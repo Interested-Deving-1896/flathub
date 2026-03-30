@@ -194,4 +194,5 @@ modules:
     sources:
       - type: git
         url: https://github.com/Interested-Deving-1896/lkm.git
+        tag: v0.1.1
         commit: 68cd92b44d98dd3eb4b0565ea9241cc1635e694f
